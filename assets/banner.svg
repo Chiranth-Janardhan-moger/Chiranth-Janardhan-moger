@@ -113,7 +113,9 @@
   <text x="48" y="98" class="name-text">Chiranth Janardhan Moger</text>
 
   <!-- Subtitle / Role -->
-  <text x="48" y="128" class="subtitle-text">Software Engineer &amp; Systems Builder &bull; Mobile Security &bull; Distributed Systems &bull; Agentic AI</text>
+ <text x="48" y="128" class="subtitle-text">
+  Software Engineer &amp; Systems Builder • Mobile Security • Distributed Systems • Agentic AI
+</text>
 
   <!-- Feature Chips Row -->
   <g transform="translate(48, 156)">
